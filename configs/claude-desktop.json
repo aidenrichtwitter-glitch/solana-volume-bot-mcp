@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opengrid": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.opengrid.us/mcp"]
+    }
+  }
+}

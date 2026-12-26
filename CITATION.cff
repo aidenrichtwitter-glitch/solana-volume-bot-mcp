@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "Solana Volume Bot MCP"
+type: software
+authors:
+  - name: "OpenGrid"
+    website: "https://opengrid.us"
+repository-code: "https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp"
+url: "https://opengrid.us/volume-bot"
+abstract: "Non-custodial Solana Volume Bot starter with an offline atomic-cycle cost simulator and read-only OpenGrid MCP status examples."
+license: MIT
+keywords:
+  - "solana"
+  - "volume bot"
+  - "jupiter"
+  - "non-custodial"
+  - "mcp"
+  - "atomic transactions"

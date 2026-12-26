@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opengrid": {
+      "url": "https://mcp.opengrid.us/mcp",
+      "headers": { "X-API-Key": "${env:OPENGRID_API_KEY}" }
+    }
+  }
+}

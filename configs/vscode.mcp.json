@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "opengrid": {
+      "type": "http",
+      "url": "https://mcp.opengrid.us/mcp"
+    }
+  }
+}

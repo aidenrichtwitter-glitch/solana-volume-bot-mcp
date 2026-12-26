@@ -1,0 +1,47 @@
+{
+  "name": "solana-volume-bot-mcp",
+  "version": "0.1.0",
+  "description": "Non-custodial Solana Volume Bot starter: offline atomic-cycle cost, DEX fee, priority fee and net budget simulator, plus keyless OpenGrid MCP discovery and read-only Volume Bot status examples.",
+  "keywords": [
+    "solana",
+    "jupiter",
+    "volume-bot",
+    "solana-volume-bot",
+    "jupiter-volume-bot",
+    "non-custodial",
+    "atomic-transactions",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agents",
+    "trading-bot",
+    "aws-policy-signer",
+    "opengrid"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://opengrid.us/volume-bot",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp.git"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "typecheck": "tsc -p . --noEmit",
+    "simulate": "node dist/examples/ts/cycle-simulator.js",
+    "discover": "node dist/examples/ts/01-keyless-discovery.js",
+    "signup": "node dist/examples/ts/02-agent-signup.js",
+    "volume-status": "node dist/examples/ts/03-volume-bot-status.js",
+    "test": "node --test dist/test/cycle-simulator.test.js",
+    "test:py": "python3 -m unittest discover -s test -p 'test_*.py'",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^5.6.0"
+  }
+}

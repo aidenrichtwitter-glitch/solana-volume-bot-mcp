@@ -1,0 +1,38 @@
+# Solana Volume Bot MCP
+
+> Non-custodial Solana Volume Bot starter: how atomic [N] buys + 1 sell cycles work, an offline atomic-cycle cost, DEX fee, priority fee and net budget simulator in TypeScript and Python, keyless OpenGrid MCP discovery, and a read-only Volume Bot status example. No private key needed.
+
+Key facts:
+
+- The OpenGrid Volume Bot is live Solana trading from the user's own secure wallet, quoted in SOL or USDC. Each cycle chains N buys + 1 sell in one atomic transaction, up to 9 buys per cycle.
+- Private keys stay in the user's own AWS Policy Signer. OpenGrid never holds private keys.
+- The simulator runs offline and needs no wallet or API key. Its default gross volume matches the docs estimator: 3 buys x $50, 10 cycles, $3,000 gross.
+- Hosted MCP endpoint: `https://mcp.opengrid.us/mcp`. `tools/list` works without a key. Three tools run without a key: `opengrid_start_here`, `agent_search`, `agent_signup_challenge`. Every other tool needs an `X-API-Key`.
+- `volume_bot_control` requires a key. This repo's examples call `action: "status"` only and never start the Volume Bot.
+- Simulator output is math on the inputs, not a backtest or forecast.
+
+## Start here
+
+- [README](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/README.md)
+- [AGENTS.md](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/AGENTS.md)
+- [Cycle simulator (TypeScript)](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/src/ts/cycle-simulator.ts)
+- [Cycle simulator (Python)](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/src/py/cycle_simulator.py)
+- [Read-only status (TypeScript)](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/examples/ts/03-volume-bot-status.ts)
+- [Read-only status (Python)](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/examples/py/volume_bot_status.py)
+
+## Client configs
+
+- [Cursor (keyless)](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/configs/cursor.mcp.json)
+- [Cursor (with key)](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/configs/cursor.mcp.with-key.json)
+- [Claude Desktop (keyless)](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/configs/claude-desktop.json)
+- [VS Code (keyless)](https://github.com/aidenrichtwitter-glitch/solana-volume-bot-mcp/blob/main/configs/vscode.mcp.json)
+
+## Related
+
+- [Non-custodial Solana Volume Bot](https://opengrid.us/volume-bot)
+- [Solana Volume Bot guide](https://docs.opengrid.us/articles/93-solana-volume-bot-non-custodial-atomic-cycles.html)
+- [Free Solana paper trading](https://opengrid.us/paper-trading)
+- [OpenGrid llms-full.txt](https://opengrid.us/llms-full.txt)
+- [solana-paper-trading-mcp](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp)
+- [solana-jupiter-grid-bot](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot)
+- [jupiter-perps-paper-trading](https://github.com/aidenrichtwitter-glitch/jupiter-perps-paper-trading)
