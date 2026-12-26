@@ -1,0 +1,46 @@
+name: Simulator tests + keyless MCP smoke
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "23 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [20, 22]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dev dependencies
+        run: npm install --no-audit --no-fund
+      - name: Typecheck and build
+        run: npm run build
+      - name: Simulator unit tests (TypeScript)
+        run: npm test
+      - name: Simulator unit tests (Python)
+        run: python3 -m unittest discover -s test -p 'test_*.py' -v
+      - name: Offline simulator CLIs
+        run: |
+          npm run simulate
+          python3 src/py/cycle_simulator.py --budget 200 --target-volume 5000
+          python3 examples/py/cycle_simulator.py --quote SOL
+      - name: Live keyless MCP smoke test (no secrets, status only)
+        run: npm run smoke
+      - name: Python keyless discovery (no secrets)
+        run: python3 examples/py/keyless_discovery.py
+      - name: Keyless curl quickstart
+        run: bash scripts/quickstart.sh
