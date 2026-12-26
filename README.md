@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen)](package.json)
 [![Python](https://img.shields.io/badge/python-%3E%3D3.9-blue)](src/py/)
+[![npm opengrid-mcp](https://img.shields.io/npm/v/opengrid-mcp?label=npm%20opengrid-mcp&color=cb3837)](https://www.npmjs.com/package/opengrid-mcp)
+[![PyPI opengrid-sdk](https://img.shields.io/pypi/v/opengrid-sdk?label=PyPI%20opengrid-sdk&color=3775a9)](https://pypi.org/project/opengrid-sdk/)
 
 A **Solana volume bot** starter for the **non-custodial Solana Volume Bot** on [OpenGrid](https://opengrid.us/volume-bot). It explains how **atomic volume bot** cycles work on Solana, ships an offline **atomic-cycle cost, DEX fee, priority fee and net budget simulator** in TypeScript and Python, and includes keyless MCP discovery plus a **read-only** Volume Bot status check through the hosted OpenGrid MCP server.
 
@@ -13,6 +15,15 @@ A **Solana volume bot** starter for the **non-custodial Solana Volume Bot** on [
 - Guide: https://docs.opengrid.us/articles/93-solana-volume-bot-non-custodial-atomic-cycles.html
 - Free Solana paper trading: https://opengrid.us/paper-trading
 - Hosted MCP endpoint: `https://mcp.opengrid.us/mcp`
+
+## Install via npm or PyPI
+
+To talk to the hosted OpenGrid MCP server (`https://mcp.opengrid.us/mcp`, 52 MCP tools: 3 keyless, 49 require `X-API-Key`) from a client or script without cloning this repo:
+
+- npm: [opengrid-mcp](https://www.npmjs.com/package/opengrid-mcp), run `npx -y opengrid-mcp` (stdio bridge for Claude Desktop and Windsurf, plus a JavaScript client). Check connectivity with `npx -y opengrid-mcp --check`.
+- PyPI: [opengrid-sdk](https://pypi.org/project/opengrid-sdk/), install with `pip install opengrid-sdk` (zero-dependency Python client).
+
+Setup details: [MCP quickstart](https://docs.opengrid.us/mcp-quickstart.html#packages).
 
 ## Contents
 
