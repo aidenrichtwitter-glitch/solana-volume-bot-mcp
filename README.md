@@ -353,6 +353,9 @@ No. It is deterministic math on your inputs: gross turnover, DEX fees, price imp
 - https://opengrid.us/paper-trading
 - https://opengrid.us
 - https://docs.opengrid.us/
+- [OpenGrid iOS app (Apple App Store)](https://apps.apple.com/us/app/open-grid-app/id6757411193)
+- [OpenGrid Android app (Google Play)](https://play.google.com/store/apps/details?id=com.opengrid.myapp)
+- [Mobile crypto grid trading bot guide (iOS and Android)](https://docs.opengrid.us/articles/139-mobile-crypto-grid-trading-bot-ios-android-non-custodial.html)
 
 ## Disclaimer
 
